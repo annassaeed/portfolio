@@ -1,5 +1,5 @@
 import { useState } from "react";
-import aboutCutout from "../assets/about-cutout.jpg";
+import aboutCutout from "../assets/annas.png";
 
 export function AboutPortrait() {
   const [photoFailed, setPhotoFailed] = useState(false);
