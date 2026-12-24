@@ -784,7 +784,7 @@ a {
   height: 100%;
   max-width: none;
   position: absolute;
-  top: 0;
+  top: 24%;
   left: 50%;
   transform: translateX(-50%);
   object-fit: cover;
@@ -1961,9 +1961,6 @@ a {
   .about-layout {
     grid-template-columns:1fr;
     gap:44px
-  }
-  .portrait-card {
-    max-width:320px
   }
   .about-copy h2 {
     font-size:clamp(34px,7vw,45px)
