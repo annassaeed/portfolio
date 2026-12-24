@@ -1,7 +1,6 @@
 import { useState } from "react";
-import aboutCutout from "../assets/about-cutout.webp";
+import aboutCutout from "../assets/about-cutout.jpg";
 
-/** Transparent waist-up placeholder. Replace the asset with Annas's actual cutout when available. */
 export function AboutPortrait() {
   const [photoFailed, setPhotoFailed] = useState(false);
 
@@ -26,7 +25,7 @@ export function AboutPortrait() {
           <img
             className="portrait-figure"
             src={aboutCutout}
-            alt="Illustrative portrait placeholder for Annas Saeed"
+            alt="Annas Saeed"
             decoding="async"
             onError={() => setPhotoFailed(true)}
           />
